@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AHYSSFL9")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25beebafdb2abdc0023a7fb983234da93f1923d4")]
 [assembly: System.Reflection.AssemblyProductAttribute("AHYSSFL9")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AHYSSFL9")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
